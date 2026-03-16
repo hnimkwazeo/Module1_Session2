@@ -1,5 +1,3 @@
-create database LibraryDB;
-
 create schema library;
 
 create table Books(
